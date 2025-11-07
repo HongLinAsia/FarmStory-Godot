@@ -1,0 +1,29 @@
+[gd_scene load_steps=3 format=3 uid="uid://jpbify36pvgb"]
+
+[ext_resource type="Script" uid="uid://1fsno4tc2xe0" path="res://src/Loading.cs" id="1_rx3dl"]
+[ext_resource type="FontFile" uid="uid://c0a3mea4s6mxp" path="res://assets/font/star_crush/Star Crush.ttf" id="2_5d8b5"]
+
+[node name="Loading" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+script = ExtResource("1_rx3dl")
+
+[node name="ProgressBar" type="ProgressBar" parent="."]
+layout_mode = 0
+offset_left = 363.0
+offset_top = 455.0
+offset_right = 857.0
+offset_bottom = 482.0
+
+[node name="Label" type="Label" parent="."]
+texture_filter = 1
+layout_mode = 0
+offset_left = 568.0
+offset_top = 373.0
+offset_right = 659.0
+offset_bottom = 402.0
+theme_override_fonts/font = ExtResource("2_5d8b5")
+theme_override_font_sizes/font_size = 30
+text = "loading"
+horizontal_alignment = 1
+vertical_alignment = 1
